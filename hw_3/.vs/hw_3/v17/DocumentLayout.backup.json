@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F3BD98F0-BFE2-4E62-B415-156DFBEAD685}|task11\\task11.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task11\\task11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F3BD98F0-BFE2-4E62-B415-156DFBEAD685}|task11\\task11.vcxproj|solutionrelative:task11\\task11.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{299149A5-53E5-4C25-9648-48D0AA7620A5}|task10\\task10.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task10\\task10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{299149A5-53E5-4C25-9648-48D0AA7620A5}|task10\\task10.vcxproj|solutionrelative:task10\\task10.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FBAA0DB-D8AA-4C22-A3D5-19F72D051190}|task9\\task9.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task9\\task9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{9FBAA0DB-D8AA-4C22-A3D5-19F72D051190}|task9\\task9.vcxproj|solutionrelative:task9\\task9.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9D1669-693F-4A9A-8790-DE4EFE143D9B}|task8\\task8.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task8\\task8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7A9D1669-693F-4A9A-8790-DE4EFE143D9B}|task8\\task8.vcxproj|solutionrelative:task8\\task8.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{26D7DE92-8719-4DD6-ABD8-3A926FC6C8FC}|task1\\task1.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task1\\task1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{26D7DE92-8719-4DD6-ABD8-3A926FC6C8FC}|task1\\task1.vcxproj|solutionrelative:task1\\task1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04296165-11F3-400C-BBE4-674DD9A8DF7F}|task7\\task7.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task7\\task7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{04296165-11F3-400C-BBE4-674DD9A8DF7F}|task7\\task7.vcxproj|solutionrelative:task7\\task7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDE9989-8388-4B73-8EBA-26E5F3A09834}|task6\\task6.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task6\\task6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4DDE9989-8388-4B73-8EBA-26E5F3A09834}|task6\\task6.vcxproj|solutionrelative:task6\\task6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6165B1E0-1EC1-45F9-9E91-5A09ECEEC2DC}|task5\\task5.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task5\\task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6165B1E0-1EC1-45F9-9E91-5A09ECEEC2DC}|task5\\task5.vcxproj|solutionrelative:task5\\task5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5AA43771-2491-4350-B71B-0507784E7B35}|task4\\task4.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task4\\task4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{5AA43771-2491-4350-B71B-0507784E7B35}|task4\\task4.vcxproj|solutionrelative:task4\\task4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB0C3D93-BB7B-4F24-87CD-F43E2F126288}|task3\\task3.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task3\\task3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{EB0C3D93-BB7B-4F24-87CD-F43E2F126288}|task3\\task3.vcxproj|solutionrelative:task3\\task3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F4536C79-EBDA-4797-891E-D648C5019834}|task2\\task2.vcxproj|C:\\Users\\fwcwv\\pan_homework\\hw_3\\task2\\task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F4536C79-EBDA-4797-891E-D648C5019834}|task2\\task2.vcxproj|solutionrelative:task2\\task2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "task11.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task11\\task11.cpp",
+              "RelativeDocumentMoniker": "task11\\task11.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task11\\task11.cpp",
+              "RelativeToolTip": "task11\\task11.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T20:28:53.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "task10.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task10\\task10.cpp",
+              "RelativeDocumentMoniker": "task10\\task10.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task10\\task10.cpp",
+              "RelativeToolTip": "task10\\task10.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T20:27:23.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "task9.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task9\\task9.cpp",
+              "RelativeDocumentMoniker": "task9\\task9.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task9\\task9.cpp",
+              "RelativeToolTip": "task9\\task9.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T20:22:47.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "task8.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task8\\task8.cpp",
+              "RelativeDocumentMoniker": "task8\\task8.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task8\\task8.cpp",
+              "RelativeToolTip": "task8\\task8.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T20:10:59.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "task7.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task7\\task7.cpp",
+              "RelativeDocumentMoniker": "task7\\task7.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task7\\task7.cpp",
+              "RelativeToolTip": "task7\\task7.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T19:59:33.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "task6.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task6\\task6.cpp",
+              "RelativeDocumentMoniker": "task6\\task6.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task6\\task6.cpp",
+              "RelativeToolTip": "task6\\task6.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T19:51:04.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "task5.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task5\\task5.cpp",
+              "RelativeDocumentMoniker": "task5\\task5.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task5\\task5.cpp",
+              "RelativeToolTip": "task5\\task5.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwB4AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T19:44:30.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "task4.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task4\\task4.cpp",
+              "RelativeDocumentMoniker": "task4\\task4.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task4\\task4.cpp",
+              "RelativeToolTip": "task4\\task4.cpp",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwBcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T19:30:32.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "task3.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task3\\task3.cpp",
+              "RelativeDocumentMoniker": "task3\\task3.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task3\\task3.cpp",
+              "RelativeToolTip": "task3\\task3.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T19:21:22.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "task2.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task2\\task2.cpp",
+              "RelativeDocumentMoniker": "task2\\task2.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task2\\task2.cpp",
+              "RelativeToolTip": "task2\\task2.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T18:01:54.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "task1.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task1\\task1.cpp",
+              "RelativeDocumentMoniker": "task1\\task1.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\hw_3\\task1\\task1.cpp",
+              "RelativeToolTip": "task1\\task1.cpp",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-15T17:19:52.129Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
