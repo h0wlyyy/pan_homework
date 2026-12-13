@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fwcwv\\pan_homework\\DZ13var_pan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4DDB15B2-FE12-4CFA-AFDF-357B949EF7B2}|DZ13var_pan\\DZ13var_pan.vcxproj|C:\\Users\\fwcwv\\pan_homework\\DZ13var_pan\\DZ13var_pan\\DZ13var_pan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4DDB15B2-FE12-4CFA-AFDF-357B949EF7B2}|DZ13var_pan\\DZ13var_pan.vcxproj|solutionrelative:DZ13var_pan\\DZ13var_pan.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DZ13var_pan.cpp",
+              "DocumentMoniker": "C:\\Users\\fwcwv\\pan_homework\\DZ13var_pan\\DZ13var_pan\\DZ13var_pan.cpp",
+              "RelativeDocumentMoniker": "DZ13var_pan\\DZ13var_pan.cpp",
+              "ToolTip": "C:\\Users\\fwcwv\\pan_homework\\DZ13var_pan\\DZ13var_pan\\DZ13var_pan.cpp",
+              "RelativeToolTip": "DZ13var_pan\\DZ13var_pan.cpp",
+              "ViewState": "AgIAAIIDAAAAAAAAAAAwwI4DAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-11T20:18:15.262Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
